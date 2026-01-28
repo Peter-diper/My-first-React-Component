@@ -1,0 +1,129 @@
+main {
+  max-width: 90vw;
+  width: 100%;
+  transition: width 300ms;
+}
+
+@media screen and (min-width: 60rem) {
+  main {
+    width: 80rem;
+  }
+}
+
+.title {
+  font-size: 38px;
+  text-align: center;
+  margin: 3rem 0;
+}
+
+.course--list {
+  display: flex;
+  flex-direction: column;
+  gap: 4.2rem;
+  width: 100%;
+}
+
+.course--item {
+  display: flex;
+  gap: 1.5rem;
+  padding: 1rem;
+  border-radius: 15px;
+  background: white;
+  width: 100%;
+}
+
+.course--img img {
+  object-fit: cover;
+  object-position: center;
+  border-radius: 20px;
+  border: 0;
+  background: #000000a9;
+  height: 19 rem;
+  width: 24rem;
+  animation: color 2s ease-in-out infinite;
+  aspect-ratio: 3/2;
+}
+.course--content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  flex: 1;
+  gap: 3.2rem;
+}
+.content--header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.course--title {
+  font-size: 2.8rem;
+}
+.course--desc {
+  font-size: 1.2rem;
+  color: gray;
+}
+
+.rate {
+  font-size: 1.5rem;
+  color: rgb(163, 138, 11);
+  text-shadow: 1px 1px rgb(245, 243, 243);
+}
+
+.course--tags .course--tag {
+  border-radius: 9px;
+  font-size: 14px;
+  padding: 0.5rem 1rem;
+  background: rgb(242, 243, 246);
+  width: fit-content;
+}
+.course--tags {
+  margin-bottom: 1rem;
+  display: flex;
+  gap: 1rem;
+}
+
+.course--status {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.course--date {
+  color: rgb(171, 171, 171);
+  font-size: 1.1rem;
+}
+
+.badge {
+  border-radius: 9px;
+  font-size: 10px;
+  font-weight: 800;
+  padding: 0.25rem 0.5rem;
+  background: rgb(242, 243, 246);
+  width: fit-content;
+}
+
+.badge--primery {
+  background-color: greenyellow;
+}
+
+.badge--secondry {
+  background-color: rgb(20, 216, 241);
+}
+
+@keyframes color {
+  0% {
+    background: #00ff15;
+  }
+  25% {
+    background: #fffb00;
+  }
+  50% {
+    background: #27ffed;
+  }
+  75% {
+    background: #e627ff;
+  }
+  100% {
+    background: #00ff15;
+  }
+}
